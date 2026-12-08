@@ -18,9 +18,15 @@ This page separates what the repository **demonstrates** (with links to the evid
 | Regression and statistical inference, including assumption checking | [Project 3 §5](../03-statistical-computing/statistical_computing.ipynb) |
 | Convex optimisation theory and gradient methods | [Project 4 §2–3](../04-optimization/optimization.ipynb) |
 | Applied parameter estimation | [Project 4 §5](../04-optimization/optimization.ipynb): logistic regression |
+| Numerical ODEs: accuracy, adaptivity, stiffness | [Project 6 §1–4](../06-differential-equations/differential_equations.ipynb) |
+| Numerical PDEs: finite differences, von Neumann stability | [Project 6 §5](../06-differential-equations/differential_equations.ipynb): heat equation |
+| Monte Carlo integration, variance reduction, MCMC | [Project 7](../07-monte-carlo/monte_carlo.ipynb) |
+| Stochastic processes (random walks, Brownian motion) | [Project 7 §4](../07-monte-carlo/monte_carlo.ipynb) |
+| Approximation theory (interpolation, splines, least squares) | [Project 8 §1–4](../08-approximation-fourier/approximation.ipynb) |
+| Fourier analysis and the FFT | [Project 8 §5](../08-approximation-fourier/approximation.ipynb) |
 | Experimental validation and reproducibility | Every project: independent references, fixed seeds, [verification report](verification.md) |
 | Python scientific stack | NumPy, SciPy, pandas, Matplotlib, Jupyter throughout |
-| Software testing | 121 pytest tests, including edge cases and statistical tests |
+| Software testing | 170 pytest tests, including edge cases and statistical tests |
 
 ## Partially demonstrated
 
@@ -41,6 +47,7 @@ This page separates what the repository **demonstrates** (with links to the evid
 
 * Advanced eigen-solvers (Hessenberg reduction, shifted/implicit QR, Krylov subspace methods)
 * Higher-order and adaptive quadrature (Simpson, Gauss–Legendre, adaptive error control)
-* Numerical ODE/PDE solvers
+* Multi-dimensional and nonlinear PDE solvers; symplectic integrators
+* Quasi-Monte Carlo and advanced MCMC (Hamiltonian Monte Carlo)
 * Second-order and quasi-Newton optimisation implemented from scratch (BFGS is used here only as a reference)
 * Performance-oriented numerical code (vectorisation strategy, compiled extensions)
